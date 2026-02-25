@@ -1,6 +1,7 @@
 # readme-check
 
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/)
+[![README Check](https://github.com/CesarMdz/readme-check/actions/workflows/readme-check.yml/badge.svg)](https://github.com/CesarMdz/readme-check/actions/workflows/readme-check.yml)
 
 CLI pequeño para evaluar la calidad base de un `README` en proyectos open source.
 
